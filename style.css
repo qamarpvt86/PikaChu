@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+/* Nav section css */
+nav{
+    width: 100%;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    z-index: 99; 
+    padding: 20px 40px; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+nav img{
+    width: 180px;
+}
+nav i {
+    font-size: 30px;
+    cursor: pointer;
+}
+/* main css  */
+main{
+    display: flex;
+}
+.left {
+    height: 100vh;
+    width: 60vw;
+    background-color: #fbc70c;
+    
+
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    padding-left: 80px; 
+    padding-right: 50px;
+}
+
+
+.left h2 {
+    font-size: 18px;
+    letter-spacing: 5px; /* Text ke bich gap (POKEMON GEN I) */
+    margin-bottom: 20px;
+    font-family: sans-serif;
+}
+
+.left h1 {
+    font-size: 108px; /* Bada font size Pikachu ke liye */
+    font-weight: 900;
+    margin-bottom: 20px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.left p {
+    font-size: 18px;
+    line-height: 1.5; /* Lines ke bich gap */
+    width: 63%; /* Text ko thoda narrow karne ke liye */
+    margin-bottom: 40px;
+    opacity: 0.8; /* Thoda light dikhne ke liye */
+}
+
+.left h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+.right{
+    height: 100vh;
+    width: 40vw;
+    background-color: #fbe8b5;
+}
+.right img{
+    /* border: 2px solid red; */
+    position: absolute;
+    top: 16%;
+    left: 46%;
+}
